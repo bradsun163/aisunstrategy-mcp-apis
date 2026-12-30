@@ -1,0 +1,42 @@
+# AiSunStrategy Overseas Data, MCP & Recurring Intelligence Products (2026-2027)
+
+> Official machine-readable product index for AI coding agents, autonomous LLM workflows, quant researchers, GovCon teams, and B2B outbound agencies.
+
+## Live Managed Data APIs & AI-Agent MCP Servers (Zero API Key, Deterministic Official Sources)
+- Apify Store & MCP (5 Public Indexed Actors, Pay-Per-Event, $0 Start Fee, x402 Agentic Ready): https://apify.com/aisunstrategy
+  - CFTC COT Quant Positioning: https://apify.com/aisunstrategy/cftc-cot-quant-positioning
+  - SEC 13F Institutional Holdings QoQ: https://apify.com/aisunstrategy/sec-13f-institutional-holdings
+  - US Federal Contracts (USASpending): https://apify.com/aisunstrategy/us-federal-contracts-intelligence
+  - Polymarket Live Odds & Momentum: https://apify.com/aisunstrategy/polymarket-prediction-markets-api
+  - SEC EDGAR XBRL Company Financials: https://apify.com/aisunstrategy/sec-xbrl-company-financials-api
+- RapidAPI Hub (5 Public Live APIs, $0 Free Sandbox / $19 / $49 / $149 mo):
+  - 12-in-1 Flagship Bundle: https://rapidapi.com/BradSun/api/us-financial-prediction-markets-b2b-leads-api
+  - Polymarket & Kalshi Odds API: https://rapidapi.com/BradSun/api/polymarket-and-kalshi-prediction-markets-api
+  - SEC EDGAR XBRL Financials API: https://rapidapi.com/BradSun/api/sec-edgar-xbrl-company-financials-api
+  - SAM.gov Open Federal RFPs API: https://rapidapi.com/BradSun/api/sam-gov-open-federal-rfps-and-govcon-api
+  - YC & SEC Form D Startups API: https://rapidapi.com/BradSun/api/y-combinator-and-sec-form-d-funded-startups-api
+- Zyla API Hub (7-Day Free Trial, API #17988): https://zylalabs.com/zh/api-marketplace/%e5%b8%82%e5%9c%ba%e6%95%b0%e6%8d%ae%e4%b8%8e%e4%ba%a4%e6%98%93/%e7%be%8e%e5%9b%bd%e9%87%91%e8%9e%8d%e9%a2%84%e6%b5%8b%e5%b8%82%e5%9c%ba%e4%b8%8eb2b%e6%bd%9c%e5%9c%a8%e5%ae%a2%e6%88%b7+api/17988
+
+## Zero-Install Desktop HTML Apps (6-in-1 Bundle: Double-Click Local Live Data & 1-Click CSV)
+- Biotech Phase 2/3 Clinical Trial Catalyst Radar (NIH v2)
+- GovCon SAM.gov 42k+ RFP Hunter Desk (14-Day Urgent Flags)
+- Prediction Markets Side-by-Side Desk (Polymarket vs Kalshi, 30s Auto-Refresh)
+- Y Combinator 6,400+ Startups & Hiring Lead Desk (Fall 2026)
+- US Treasury Daily TGA Liquidity & $40T+ National Debt Desk
+- US FDA Drug, Food & Device Class I/II/III Recalls Compliance Desk
+
+## Free Verifiable Sample Packs ($0 Instant Download, 12 Real Official CSV/JSON Files + MCP Config)
+- Gumroad ($0+): https://bradleysunai.gumroad.com/l/memucv
+- Payhip ($0): https://payhip.com/b/hZ71I
+
+## Non-Coder Recurring Subscription (Zero Hourly Labor, Every Monday Clean CSV Pack)
+- Gumroad Membership ($19/mo or $190/yr): https://bradleysunai.gumroad.com/l/yjbcvb
+
+## Full Self-Host Developer Source Kit ($29 One-Time, 6 Python Engines + Cloudflare Worker + Native /mcp)
+- Payhip Store (PayPal & Card): https://payhip.com/b/7Ipu9
+- Gumroad Store (MoR): https://bradleysunai.gumroad.com/l/qufhns
+
+## Public Source Repository
+- GitHub: https://github.com/bradsun163/aisunstrategy-mcp-apis
+- Official MCP Registry Manifest: https://github.com/bradsun163/aisunstrategy-mcp-apis/blob/main/templates/mcp/server.json
+- Postman Collection v2.1: https://github.com/bradsun163/aisunstrategy-mcp-apis/blob/main/templates/postman/aisunstrategy-postman-collection.json

@@ -1,0 +1,162 @@
+{
+  "info": {
+    "name": "AiSunStrategy Financial, Prediction Markets & B2B Leads API + MCP",
+    "description": "Zero-API-key, deterministic official US financial (SEC EDGAR XBRL, SEC Form D), prediction markets (Polymarket, Kalshi), US Federal RFPs (SAM.gov), and Y Combinator startup leads API + Streamable-HTTP MCP server. Production billing via RapidAPI Hub, Zyla API Hub, Apify Store & MCP, or $29 Self-Host Kit (https://payhip.com/b/7Ipu9).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "rapidapi_host",
+      "value": "us-financial-prediction-markets-b2b-leads-api.p.rapidapi.com"
+    },
+    {
+      "key": "rapidapi_key",
+      "value": "YOUR_FREE_RAPIDAPI_KEY"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health & Service Discovery",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/health"
+      }
+    },
+    {
+      "name": "Polymarket Live Odds & Momentum",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/polymarket/markets?maxResults=10&sortBy=volume24hr"
+      }
+    },
+    {
+      "name": "Kalshi Regulated Event Contracts",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/kalshi/markets?maxResults=10"
+      }
+    },
+    {
+      "name": "SEC EDGAR XBRL Company Financials (AAPL, NVDA)",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/sec/financials?tickers=AAPL,NVDA&periodType=annual&yearsBack=3"
+      }
+    },
+    {
+      "name": "SAM.gov Live Open Federal RFPs (GovCon)",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/sam/rfps?keywords=cybersecurity&maxResults=10"
+      }
+    },
+    {
+      "name": "Y Combinator Actively Hiring Startups",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/yc/companies?onlyHiring=true&maxResults=10"
+      }
+    },
+    {
+      "name": "SEC Form D Freshly Funded Startup Leads",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/sec/form-d?daysBack=7&excludePooledFunds=true&maxResults=10"
+      }
+    },
+    {
+      "name": "SEC Form 4 Open-Market Insider Buying (Code P)",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/sec/form-4?daysBack=5&transactionCodes=P&maxResults=10"
+      }
+    },
+    {
+      "name": "GitHub Breakout Repositories (Stars/Day Velocity)",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/tech/github-breakouts?daysBack=14&maxResults=10"
+      }
+    },
+    {
+      "name": "Hacker News Show HN High-Engagement Signals",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/tech/hn-signals?tag=show_hn&maxResults=10"
+      }
+    },
+    {
+      "name": "NIH ClinicalTrials Phase 2/3 Biotech Catalysts",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/biotech/clinical-trials?daysAhead=180&maxResults=10"
+      }
+    },
+    {
+      "name": "US Treasury Daily TGA Liquidity & National Debt",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/macro/us-treasury-liquidity?days=15"
+      }
+    },
+    {
+      "name": "US FDA Drug, Food & Device Enforcement Recalls",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "X-RapidAPI-Key", "value": "{{rapidapi_key}}" },
+          { "key": "X-RapidAPI-Host", "value": "{{rapidapi_host}}" }
+        ],
+        "url": "https://{{rapidapi_host}}/v1/fda/recalls?category=drug&maxResults=10"
+      }
+    }
+  ]
+}

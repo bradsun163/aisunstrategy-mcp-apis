@@ -1,0 +1,15 @@
+{
+  "name": "AiSunStrategy Official US Financial, Prediction Markets & GovCon MCP",
+  "description": "Zero-API-key deterministic official US financial, prediction-market, GovCon, biotech, macro liquidity, and FDA regulatory data APIs and MCP servers.",
+  "url": "https://bradsun163.github.io/aisunstrategy-mcp-apis/",
+  "repository": "https://github.com/bradsun163/aisunstrategy-mcp-apis",
+  "servers": [
+    {
+      "name": "aisunstrategy-us-data-mcp",
+      "title": "AiSunStrategy US Financial, Prediction Markets & GovCon MCP",
+      "transport": "streamable-http",
+      "endpoint": "https://mcp.apify.com/?actors=aisunstrategy/cftc-cot-quant-positioning,aisunstrategy/sec-13f-institutional-holdings,aisunstrategy/sec-xbrl-company-financials-api,aisunstrategy/polymarket-prediction-markets-api,aisunstrategy/us-federal-contracts-intelligence",
+      "documentation": "https://github.com/bradsun163/aisunstrategy-mcp-apis"
+    }
+  ]
+}
