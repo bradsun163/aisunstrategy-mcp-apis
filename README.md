@@ -6,6 +6,8 @@
 [![RapidAPI Hub](https://img.shields.io/badge/RapidAPI-5%20Live%20APIs-2563eb?style=flat-square)](https://rapidapi.com/BradSun/api/us-financial-prediction-markets-b2b-leads-api)
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bradsun163-aisunstrategy-mcp-apis-1c9a7e6f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bradsun163-aisunstrategy-mcp-apis-1c9a7e6f)
+
 
 > **Zero-dependency open-source Python library and local `stdio` MCP server** (MIT) for deterministic prediction-market analytics (Polymarket & Kalshi overround %, bid-ask spread in bps, 24h momentum), US Treasury daily TGA liquidity & debt, and SEC EDGAR Form 4 open-market insider purchases, paired with optional hosted cloud APIs & MCP companions.
 
