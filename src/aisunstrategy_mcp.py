@@ -393,9 +393,13 @@ def run_stdio_server() -> None:
             sys.stdout.flush()
 
 
-if __name__ == "__main__":
+def main() -> None:
     if "--demo" in sys.argv:
         print("Polymarket sample:", json.dumps(fetch_polymarket_odds(max_results=2), indent=2))
         print("Treasury TGA sample:", json.dumps(fetch_us_treasury_tga_liquidity(days=2), indent=2))
     else:
         run_stdio_server()
+
+
+if __name__ == "__main__":
+    main()

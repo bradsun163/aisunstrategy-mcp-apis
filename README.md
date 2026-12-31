@@ -12,9 +12,28 @@ No brittle HTML scrapers. No rotating proxy headaches. No LLM hallucinations. Ev
 
 ---
 
-## Run the Open-Source Local MCP Server (0 Dependencies, 0 API Keys, MIT)
+## Run the Open-Source Local MCP Server (1-Line `uvx`, 0 Dependencies, 0 API Keys, MIT)
 
-The core Python library and JSON-RPC 2.0 `stdio` MCP server live right in [`src/aisunstrategy_mcp.py`](src/aisunstrategy_mcp.py) with unit tests in [`tests/test_mcp.py`](tests/test_mcp.py). It uses only the Python 3.10+ standard library (zero `pip install`, zero API keys):
+The core Python library and JSON-RPC 2.0 `stdio` MCP server live right in [`src/aisunstrategy_mcp.py`](src/aisunstrategy_mcp.py) with unit tests in [`tests/test_mcp.py`](tests/test_mcp.py). It uses only the Python 3.10+ standard library (zero dependencies, zero API keys).
+
+### Option A: Zero-Clone 1-Line `uvx` Config (Claude Desktop / Cursor / Windsurf)
+
+```json
+{
+  "mcpServers": {
+    "aisunstrategy": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/bradsun163/aisunstrategy-mcp-apis",
+        "aisunstrategy-mcp"
+      ]
+    }
+  }
+}
+```
+
+### Option B: Direct Local Python Execution
 
 ```bash
 # 1. Run deterministic unit tests (Polymarket spread/overround, Kalshi parlay filter, TGA liquidity, MCP RPC)
@@ -23,21 +42,8 @@ python -m unittest discover -s tests -v
 # 2. Pull live Polymarket & US Treasury TGA data directly from your terminal
 python src/aisunstrategy_mcp.py --demo
 
-# 3. Or run as a local stdio MCP server in Claude Desktop / Cursor
+# 3. Or run as a local stdio MCP server
 python src/aisunstrategy_mcp.py
-```
-
-Add directly to Claude Desktop or Cursor (`mcpServers` config) for 100% free local execution:
-
-```json
-{
-  "mcpServers": {
-    "aisunstrategy-local": {
-      "command": "python",
-      "args": ["src/aisunstrategy_mcp.py"]
-    }
-  }
-}
 ```
 
 ### Public MIT Scope vs Optional Hosted Cloud Companions
