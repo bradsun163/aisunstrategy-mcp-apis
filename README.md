@@ -1,6 +1,7 @@
 # AiSunStrategy Official US Financial, Prediction Markets & GovCon APIs + MCP
 
-[![MCP Compatible](https://img.shields.io/badge/MCP-Local%20Stdio%20%2B%20Hosted-38bdf8?style=flat-square)](#run-the-open-source-local-mcp-server-0-dependencies)
+[![MCP Compatible](https://img.shields.io/badge/MCP-Local%20Stdio%20%2B%20Hosted-38bdf8?style=flat-square)](#run-the-open-source-local-mcp-server-1-line-uvx-0-dependencies-0-api-keys-mit)
+[![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-v1.1.0%20Live-8b5cf6?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=aisunstrategy)
 [![Zero API Keys](https://img.shields.io/badge/Auth-Zero%20Upstream%20Keys-10b981?style=flat-square)](#12-deterministic-official-data-engines)
 [![Apify Store](https://img.shields.io/badge/Apify%20Store-5%20Public%20Actors-00c853?style=flat-square)](https://apify.com/aisunstrategy)
 [![RapidAPI Hub](https://img.shields.io/badge/RapidAPI-5%20Live%20APIs-2563eb?style=flat-square)](https://rapidapi.com/BradSun/api/us-financial-prediction-markets-b2b-leads-api)

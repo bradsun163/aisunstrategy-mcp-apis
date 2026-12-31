@@ -3,8 +3,8 @@
   "name": "io.github.bradsun163/aisunstrategy-quant-b2b-data",
   "title": "AiSunStrategy Financial, Prediction Markets & GovCon MCP Server",
   "description": "Zero-key official US SEC EDGAR, CFTC COT, Polymarket & US federal contracts data via Apify MCP.",
-  "version": "1.0.0",
-  "websiteUrl": "https://aisunstrategy.com",
+  "version": "1.1.0",
+  "websiteUrl": "https://bradsun163.github.io/aisunstrategy-mcp-apis/",
   "repository": {
     "url": "https://github.com/bradsun163/aisunstrategy-mcp-apis",
     "source": "github"
