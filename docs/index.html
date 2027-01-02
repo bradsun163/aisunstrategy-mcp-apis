@@ -125,5 +125,29 @@
       AiSunStrategy · Official US Public Data Engineering Software Only · Not Investment Advice · <a href="https://github.com/bradsun163/aisunstrategy-mcp-apis" style="color:#38bdf8">github.com/bradsun163/aisunstrategy-mcp-apis</a>
     </footer>
   </div>
+  <script>
+  (function(){
+    try {
+      var qs = new URLSearchParams(location.search);
+      if (qs.get("aisun_owner") === "1") localStorage.setItem("aisun_owner", "1");
+      var isOwner = localStorage.getItem("aisun_owner") === "1";
+      var t0 = Date.now(), gestures = 0, sent = false;
+      var src = qs.get("utm_source") || qs.get("src") || (document.referrer ? new URL(document.referrer).hostname : "direct");
+      function send(kind, target) {
+        var payload = JSON.stringify({ kind: kind, page: "gh_pages_showcase", target: target || "", src: src, dwellMs: Date.now() - t0, gestures: gestures, webdriver: Boolean(navigator.webdriver), vw: window.innerWidth || 0, vh: window.innerHeight || 0, owner: isOwner });
+        var url = "https://aisunstrategy-data-gateway.bradsun91.workers.dev/t/beacon";
+        if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([payload], { type: "text/plain" }));
+        else fetch(url, { method: "POST", body: payload, keepalive: true }).catch(function(){});
+      }
+      function bump() { gestures++; if (!sent && gestures >= 1 && (Date.now() - t0) >= 2500) { sent = true; send("human_engaged", ""); } }
+      ["pointermove","scroll","keydown","click"].forEach(function(e){ window.addEventListener(e, bump, { passive: true }); });
+      setTimeout(function(){ if (!sent && gestures >= 1) { sent = true; send("human_engaged", ""); } }, 3500);
+      document.addEventListener("click", function(ev){
+        var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+        if (a && /^https?:\/\//.test(a.href) && a.hostname !== location.hostname) send("outbound_click", a.hostname + a.pathname.slice(0, 48));
+      }, { passive: true });
+    } catch(e) {}
+  })();
+  </script>
 </body>
 </html>
